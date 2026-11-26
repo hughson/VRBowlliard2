@@ -1,5 +1,5 @@
 /* Shared header/footer, injected so nav lives in one place without a build step.
- * Each page sets <body data-nav="home|boards|story|about|support|privacy">.
+ * Each page sets <body data-nav="home|boards|live|story|about|support|privacy">.
  *
  * Links are built from the site root derived at runtime from this script's own
  * URL, so the same file works from the root, from /pages/, and from a project
@@ -14,6 +14,7 @@
   const LINKS = [
     ['home', '', 'The Game'],
     ['boards', 'pages/leaderboards.html', 'Leaderboards'],
+    ['live', 'pages/live.html', 'Live'],
     ['story', 'pages/story.html', 'Story'],
     ['about', 'pages/about.html', 'About'],
     ['support', 'pages/support.html', 'Support']
@@ -41,6 +42,7 @@
         <div>© ${new Date().getFullYear()} Deucejuice Studios</div>
         <nav>
           <a href="${root}pages/leaderboards.html">Leaderboards</a>
+          <a href="${root}pages/live.html">Live</a>
           <a href="${root}pages/story.html">Story</a>
           <a href="${root}pages/about.html">About</a>
           <a href="${root}pages/support.html">Support</a>

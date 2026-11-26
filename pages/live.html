@@ -1,0 +1,57 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Live — The Last Rack</title>
+<meta name="description" content="Table 2 of The Last Rack, live: every shot from a camera above the table, with two commentators calling the game.">
+<link rel="icon" href="../assets/icon.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@600;700&family=Inter:wght@400;500;600;700&display=swap">
+<link rel="stylesheet" href="../css/site.css">
+</head>
+<body data-nav="live">
+
+<section class="section">
+  <div class="wrap">
+    <div class="lb-intro">
+      <h1>Table 2, live</h1>
+      <p class="muted">A camera hangs over table 2 in an open room at The Last Rack. Whoever
+        is playing, you can watch every shot here, with two commentators calling the game.
+        Player voices are never in the stream.</p>
+    </div>
+
+    <!-- js/live.js fills this: a still with a play button, and the YouTube player only
+         after the visitor presses it, so nothing from YouTube loads (and no YouTube
+         cookies are set) until then. The channel is set at the top of live.js. -->
+    <div id="live-app" class="live-player">
+      <noscript><p class="notice">The stream needs JavaScript to load the YouTube player.</p></noscript>
+    </div>
+
+    <div class="features live-notes">
+      <div class="feature">
+        <span class="ico">🎥</span>
+        <h3>One camera, table 2</h3>
+        <p>Players in the room can't see it. It sits where the whole table and every
+          pocket are in view.</p>
+      </div>
+      <div class="feature">
+        <span class="ico">🎙️</span>
+        <h3>Two commentators</h3>
+        <p>Two AI commentators follow the game as it unfolds: the shots, the runs, the
+          misses and the score.</p>
+      </div>
+      <div class="feature">
+        <span class="ico">⏱️</span>
+        <h3>A few seconds behind</h3>
+        <p>The stream runs a little behind the room, usually under half a minute.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<script src="../js/chrome.js"></script>
+<script src="../js/live.js"></script>
+</body>
+</html>

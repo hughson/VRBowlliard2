@@ -9,6 +9,8 @@ Live at https://hughson.github.io/VRBowlliard2/ (GitHub Pages, `main`, root).
 
 - `index.html` — the game, with the live "Playing now / Rooms open" counts
 - `pages/leaderboards.html` — Bowlliards, darts and the all-time richest, top 100
+- `pages/live.html` — table 2's YouTube stream (`js/live.js`: set the channel id at the top;
+  the player loads only when a visitor presses play)
 - `pages/story.html` — the comic
 - `pages/about.html` — what's in the pub
 - `pages/support.html` — requirements, FAQ, contact

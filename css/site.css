@@ -492,3 +492,41 @@ p{margin:0 0 1em}
   .lb-badge{margin-left:6px}
   .chip{padding:7px 13px;font-size:11px}
 }
+
+/* ---------- live page ---------- */
+.live-player{margin:8px 0 34px}
+.live-frame{
+  position:relative;aspect-ratio:16/9;border-radius:var(--r-lg);overflow:hidden;
+  border:1px solid var(--line-hi);background:#000;box-shadow:var(--shadow),var(--glow);
+}
+.live-frame iframe{position:absolute;inset:0;width:100%;height:100%;border:0}
+.live-cover{
+  position:absolute;inset:0;display:flex;flex-direction:column;align-items:center;justify-content:center;
+  gap:12px;padding:20px;border:0;font:inherit;color:var(--text);text-align:center;cursor:pointer;
+  background:linear-gradient(180deg,#000c,#000e),var(--poster) center/contain no-repeat,var(--bg-2);
+}
+.live-off .live-cover{cursor:default}
+.live-cover p{margin:0;font-family:var(--display);font-size:clamp(1.2rem,3vw,1.8rem);
+  text-transform:uppercase;letter-spacing:.06em}
+.live-cover small{color:var(--muted);font-size:12px;max-width:44ch}
+.live-tag{
+  font-size:11px;font-weight:800;letter-spacing:.18em;text-transform:uppercase;
+  padding:4px 12px;border-radius:999px;color:#fff;background:#e0362c;box-shadow:0 0 18px -4px #e0362c;
+}
+.live-tag.off{background:var(--bg-4);color:var(--muted);box-shadow:none;border:1px solid var(--line-hi)}
+.live-play{
+  width:76px;height:76px;border-radius:50%;position:relative;
+  background:linear-gradient(180deg,var(--cyan-hi),var(--cyan) 46%,#1f9ec7);
+  box-shadow:0 0 34px -6px var(--cyan),inset 0 1px 0 #ffffff99;transition:transform .18s;
+}
+.live-play::after{
+  content:"";position:absolute;left:31px;top:24px;
+  border-left:22px solid #03202b;border-top:14px solid transparent;border-bottom:14px solid transparent;
+}
+.live-cover:hover .live-play{transform:scale(1.06)}
+.live-cover:focus-visible{outline:2px solid var(--cyan-hi);outline-offset:-4px}
+@media (max-width:560px){
+  .live-play{width:58px;height:58px}
+  .live-play::after{left:23px;top:17px;border-left-width:18px;border-top-width:12px;border-bottom-width:12px}
+  .live-cover small{display:none}
+}
